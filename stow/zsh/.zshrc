@@ -118,9 +118,9 @@ eval "$(starship init zsh)"
 export PATH="$HOME/.local/bin:$PATH"
 
 # Fallback do AWS_PROFILE: se nenhuma ferramenta (aws-vault, aws-sso) tiver
-# setado o env var, assume "default" — daí o segmento AWS do prompt mostra
+# setado o env var, assume "staging" (perfil real, não-prod) — daí o segmento AWS do prompt mostra
 # algo sempre. Usa o idioma `${VAR:=val}` que só atribui se VAR estiver vazio.
-: "${AWS_PROFILE:=default}"
+: "${AWS_PROFILE:=staging}"
 export AWS_PROFILE
 
 # ============================================================================
